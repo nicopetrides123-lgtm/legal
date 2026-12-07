@@ -96,6 +96,9 @@ APPS = [
     # Math Quest: added 2026-09-25. No GoogleMobileAds, no StoreKit and no network
     # code anywhere in the target (verified in source); its only off-device path
     # is NSUbiquitousKeyValueStore progress sync, hence "offline" + icloud.
+    # Actuary Quest: added 2026-12-06. No GoogleMobileAds, StoreKit, iCloud or network code
+    # anywhere in the target (verified in source) -> plain "offline", no icloud flag.
+    {"slug": "actuary-quest",     "name": "Actuary Quest",      "category": "offline", "blurb": "An offline study app for actuarial exams P, FM, FAM and SRM."},
     {"slug": "math-quest",        "name": "Math Quest",         "category": "offline", "blurb": "An app for learning and practicing math, from counting to calculus.", "icloud": True},
     # LedgerQuest: added 2026-11-02. Real AdMob units (app ca-app-pub-7603265843182353~7041852736)
     # banner + interstitial, UMP consent, non-personalized requests. StoreKit added
