@@ -21,7 +21,7 @@ CONFIG = {
     "site_title": "App Legal Center",
     # Bump this whenever the policy text materially changes -- the policies
     # themselves promise that material changes get a new "last updated" date.
-    "updated": "August 5, 2026",
+    "updated": "December 8, 2026",
 }
 
 # ---------------------------------------------------------------------------
@@ -34,6 +34,7 @@ CONFIG = {
 #              "ads"      = shows Google AdMob ads (collects device/ad data)
 #              "iap"      = in-app purchases, offline content, no ads
 #              "cloud"    = accounts + data stored in the cloud (Firebase)
+#   camera   : optional, name of an on-device camera feature (adds a Camera section)
 #   icloud   : optional, True if the app syncs via the USER's own iCloud
 #              (NSUbiquitousKeyValueStore / CloudKit). Adds a short section.
 #
@@ -67,7 +68,7 @@ APPS = [
     # Keeps iap:True for its three non-consumables.
     {"slug": "cashflow",          "name": "Cashflow",           "category": "ads",     "iap": True, "blurb": "An offline personal-finance learning and budgeting app."},
     {"slug": "dailyhealth",       "name": "DailyHealth",        "category": "offline", "blurb": "A private, fully offline health tracker."},
-    {"slug": "signquest",         "name": "SignQuest",          "category": "ads",     "blurb": "An app for learning American Sign Language."},
+    {"slug": "signquest",         "name": "SignQuest",          "category": "ads",     "iap": True, "camera": "Sign Check", "blurb": "An app for learning American Sign Language."},
     # ʻŌleloQuest was "iap", but it ships live AdMob banner/interstitial/rewarded
     # units -- the "iap" text claims "no advertising", which would have been false.
     {"slug": "oleloquest",        "name": "ʻŌleloQuest",         "category": "ads",     "iap": True, "blurb": "A lesson-based app for learning the Hawaiian language."},
@@ -299,6 +300,17 @@ will delete it.</p>
 travels through <strong>your</strong> Apple account, not through us &mdash; we operate no servers
 and never receive it. Apple handles it under Apple&rsquo;s privacy policy. You can turn this off
 in iOS Settings, and deleting the app removes its local copy.</p>
+"""
+
+    # Apps with an optional on-device camera feature. State plainly that frames
+    # are analysed locally and never stored or transmitted.
+    if app.get("camera"):
+        sections += f"""
+<h2>Camera</h2>
+<p>{name}&rsquo;s {app["camera"]} feature can use your device&rsquo;s front camera, only if you
+allow it, to see your hand while you practice. Video is analysed on your device in real time. It
+is never recorded, saved, or sent to us or to anyone else. You can turn camera access off at any
+time in iOS Settings, and every other feature works without it.</p>
 """
 
     shared_tail = f"""
