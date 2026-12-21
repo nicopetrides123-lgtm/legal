@@ -55,9 +55,9 @@ APPS = [
     {"slug": "reactor",           "name": "Reactor",            "category": "ads",     "blurb": "An idle reactor tap-and-build game."},
     {"slug": "blockburst",        "name": "BlockBurst",         "category": "ads",     "blurb": "A block-drop grid puzzle game."},
     {"slug": "matcha-tycoon",     "name": "Matcha Shop Tycoon", "category": "ads",     "blurb": "A matcha-shop tycoon simulation game."},
-    # EconQuest and ʻŌleloQuest are the only two "ads" apps that really sell IAPs
+    # Econ Daily and ʻŌleloQuest are the only two "ads" apps that really sell IAPs
     # (verified: `import StoreKit` + a .storekit file in each).
-    {"slug": "econquest",         "name": "EconQuest",          "category": "ads",     "iap": True, "blurb": "A game-based app for learning economics."},
+    {"slug": "econquest",         "name": "Econ Daily",         "category": "ads",     "iap": True, "blurb": "A game-based app for learning economics."},
     {"slug": "strategylab",       "name": "StrategyLab",        "category": "ads",     "blurb": "A stock-strategy backtesting app."},
     # Derivatives 101 and SignQuest were "offline", whose text claims "no
     # advertising" -- but both ship live AdMob unit ids, a real

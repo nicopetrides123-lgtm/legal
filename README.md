@@ -63,7 +63,7 @@ Privacy "nutrition label" you fill out in App Store Connect. Categories used:
 - **offline** — collects/transmits no data (Derivatives 101, Cashflow,
   DailyHealth, SignQuest).
 - **ads** — shows Google AdMob ads, which collect device/ad data (Color Sort,
-  Reactor, BlockBurst, Matcha Shop Tycoon, EconQuest, StrategyLab,
+  Reactor, BlockBurst, Matcha Shop Tycoon, Econ Daily, StrategyLab,
   ʻŌleloQuest).
 - **iap** — in-app purchases, offline content, no ads (SigmaQuest, Chipwave,
   Nova Swarm).
