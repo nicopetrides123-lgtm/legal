@@ -94,13 +94,12 @@ APPS = [
     # wired in. "iap" claims "no advertising", which is now false. Keeps iap:True
     # for its three Core consumables and the Nova Pack non-consumable.
     {"slug": "novaswarm",         "name": "Nova Swarm",         "category": "ads",     "iap": True, "blurb": "A bullet-heaven arcade roguelite."},
-    # Math Quest: added 2026-09-25. No GoogleMobileAds, no StoreKit and no network
-    # code anywhere in the target (verified in source); its only off-device path
-    # is NSUbiquitousKeyValueStore progress sync, hence "offline" + icloud.
     # Actuary Prep: added 2026-12-06; moved offline -> ads+iap same day. Ships Google AdMob
     # (banner + interstitial, UMP consent) and a No Ads auto-renewable subscription (StoreKit).
     {"slug": "actuary-quest",     "name": "Actuary Prep",      "category": "ads",     "iap": True, "blurb": "A study app for actuarial exams P, FM, FAM and SRM."},
-    {"slug": "math-quest",        "name": "Math Quest",         "category": "offline", "blurb": "An app for learning and practicing math, from counting to calculus.", "icloud": True},
+    # Math Quest: 2026-12-22 added AdMob (UMP then ATT) and StoreKit Pro -> "ads" + iap.
+    # Progress still syncs through the user's own iCloud key-value store.
+    {"slug": "math-quest",        "name": "Mathmend",           "category": "ads",     "iap": True, "blurb": "An app for learning and practicing math, from counting to calculus.", "icloud": True},
     # LedgerQuest: added 2026-11-02. Real AdMob units (app ca-app-pub-7603265843182353~7041852736)
     # banner + interstitial, UMP consent, non-personalized requests. StoreKit added
     # 2026-11-02 (Remove Ads, Pro, themes, readiness report, shields, boosts, tips) -> "iap".
