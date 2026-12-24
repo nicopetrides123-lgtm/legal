@@ -63,10 +63,10 @@ APPS = [
     # advertising" -- but both ship live AdMob unit ids, a real
     # GADApplicationIdentifier, MobileAds.start() and banners in the UI.
     {"slug": "derivatives-101",   "name": "Derivatives 101",    "category": "ads",     "blurb": "A course app for learning options and derivatives."},
-    # Cashflow: moved iap -> ads 2026-09-01. Real AdMob units are being wired in,
+    # Runway (was Cashflow; slug kept so live URLs don't break): moved iap -> ads 2026-09-01. Real AdMob units are being wired in,
     # so "iap" (which claims "no advertising") would understate what it collects.
     # Keeps iap:True for its three non-consumables.
-    {"slug": "cashflow",          "name": "Cashflow",           "category": "ads",     "iap": True, "blurb": "An offline personal-finance learning and budgeting app."},
+    {"slug": "cashflow",          "name": "Runway",             "category": "ads",     "iap": True, "blurb": "A budgeting app that shows what you can safely spend today."},
     {"slug": "dailyhealth",       "name": "DailyHealth",        "category": "offline", "blurb": "A private, fully offline health tracker."},
     {"slug": "signquest",         "name": "SignQuest",          "category": "ads",     "iap": True, "camera": "Sign Check", "blurb": "An app for learning American Sign Language."},
     # ʻŌleloQuest was "iap", but it ships live AdMob banner/interstitial/rewarded
